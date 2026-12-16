@@ -1,0 +1,1 @@
+var e=new URL(`21_kerem-CArEtj60.glb`,import.meta.url).href;export{e as default};

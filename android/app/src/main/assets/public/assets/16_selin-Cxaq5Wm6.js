@@ -1,0 +1,1 @@
+var e=new URL(`16_selin-ChvWn_6V.glb`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`11_rumeysa-DywIiiVI.glb`,import.meta.url).href;export{e as default};

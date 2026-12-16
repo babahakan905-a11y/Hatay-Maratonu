@@ -1,0 +1,1 @@
+var e=new URL(`10_busra-BYqBatTl.glb`,import.meta.url).href;export{e as default};

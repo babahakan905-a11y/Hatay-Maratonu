@@ -1,0 +1,1 @@
+var e=new URL(`14_kadir-D_ceu_Qx.glb`,import.meta.url).href;export{e as default};

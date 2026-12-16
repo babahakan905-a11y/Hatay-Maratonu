@@ -1,0 +1,1 @@
+var e=new URL(`dolmus_van-BP-77KNR.glb`,import.meta.url).href;export{e as default};

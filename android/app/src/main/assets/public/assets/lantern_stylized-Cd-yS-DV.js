@@ -1,0 +1,1 @@
+var e=new URL(`lantern_stylized-E1WONYuJ.glb`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`police_dog-CCmULZp5.glb`,import.meta.url).href;export{e as default};

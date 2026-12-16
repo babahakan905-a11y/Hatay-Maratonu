@@ -1,0 +1,1 @@
+var e=new URL(`police-Dc-qXWp8.glb`,import.meta.url).href;export{e as default};

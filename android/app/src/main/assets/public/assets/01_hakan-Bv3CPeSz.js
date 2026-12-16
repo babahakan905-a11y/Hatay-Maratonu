@@ -1,0 +1,1 @@
+var e=new URL(`01_hakan-Dh_zlS2f.glb`,import.meta.url).href;export{e as default};

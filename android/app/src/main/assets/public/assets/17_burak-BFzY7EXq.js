@@ -1,0 +1,1 @@
+var e=new URL(`17_burak-DSigmdoB.glb`,import.meta.url).href;export{e as default};

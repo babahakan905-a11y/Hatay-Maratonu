@@ -1,0 +1,1 @@
+var e=new URL(`tree_stylized-BOByhroS.glb`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`20_cansu-myUeGDZ1.glb`,import.meta.url).href;export{e as default};
